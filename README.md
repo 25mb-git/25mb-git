@@ -1,7 +1,7 @@
 # **Millie Bay (@25mb-git)**  
 - 🎓 **Undergraduate student** at the University of Toronto  
 - Passionate about **Interdisciplinary Art and Technology**  
-- ✨ **Art Portfolio**: [View my work](https://mac-mini.boga-vector.ts.net)  
+- ✨ **Art Portfolio**: [View my work](https://mac-mini.boga-vector.ts.net/art)  
 - 🤖 **LLM Chatbot Projects**:  
   - **Mistral-7B**: [Explore the chatbot](https://mac-mini.boga-vector.ts.net/mistral)  
   - **OpenAI**: [Explore the chatbot](https://mac-mini.boga-vector.ts.net/openai)  
