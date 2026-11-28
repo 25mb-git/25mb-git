@@ -1,6 +1,6 @@
 # Millie Bay
 
-Computer Science Specialist student at the University of Toronto, interested in art and technology. My projects include an art gallery, local document tools, and a storytelling app built around character photos.
+Computer Science Specialist student at the University of Toronto. My projects include an art gallery, local document tools, and a storytelling app built around character photos.
 
 ## Featured: Framecraft
 
