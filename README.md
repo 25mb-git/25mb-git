@@ -4,7 +4,7 @@ Computer Science Specialist student at the University of Toronto. My projects in
 
 ## Featured: Framecraft
 
-[Framecraft](https://github.com/25mb-git/framecraft) turns character references into new scenes and short narrated films on an Apple silicon Mac. It grew from a prototype using hosted AI services into a local workflow with scene previews, approval before animation, and resumable rendering.
+[Framecraft](https://github.com/25mb-git/framecraft) turns character references into new scenes and short narrated films on an Apple silicon Mac. It grew from a prototype using hosted AI services into a local workflow with scene previews, approval before animation, and resumable rendering. [Try it in your browser](https://my.mora-aldebaran.ts.net:8443) — the public demo runs on a Mac mini.
 
 [![Framecraft studio](https://raw.githubusercontent.com/25mb-git/framecraft/main/docs/images/studio.png)](https://github.com/25mb-git/framecraft)
 
