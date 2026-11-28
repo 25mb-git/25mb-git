@@ -1,6 +1,6 @@
 # Millie Bay
 
-Undergraduate at the University of Toronto, interested in art and technology. My projects include an art gallery, local document tools, and a storytelling app built around character photos.
+Computer Science Specialist student at the University of Toronto, interested in art and technology. My projects include an art gallery, local document tools, and a storytelling app built around character photos.
 
 ## Featured: Framecraft
 
@@ -12,11 +12,11 @@ Undergraduate at the University of Toronto, interested in art and technology. My
 
 | Project | What it does |
 | --- | --- |
-| [Framecraft](https://github.com/25mb-git/framecraft) | Creates and animates scenes from character photos using local models. Python, Streamlit, and MLX. |
-| [Art and Video Gallery](https://github.com/25mb-git/art-gallery) | Displays artwork and videos, with editing controls and SQLite storage. Python and Streamlit. |
+| [Framecraft](https://github.com/25mb-git/framecraft) | Creates and animates scenes from character photos using local models. Python, Streamlit, and MLX. [Current models](https://github.com/25mb-git/framecraft#models). |
+| [Art and Video Gallery](https://mac-mini.boga-vector.ts.net/art) | Visit the gallery website. [Source (older version)](https://github.com/25mb-git/art-gallery); the repository does not reflect the current site. |
 | [PDF Chat](https://github.com/25mb-git/pdfchat) | Local PDF question answering with Mistral/Ollama and FAISS retrieval. A fork of [SonicWarrior1/pdfchat](https://github.com/SonicWarrior1/pdfchat), with changes to retrieval, multi-file uploads, and session workspaces. |
 
-Each repository includes its source and setup notes.
+Framecraft and PDF Chat include source and setup notes. For the gallery, use the website link above.
 
 ## Writing and contact
 
